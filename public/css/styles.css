@@ -248,41 +248,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; margin: 0; let
 .cta-final .section-sub { margin-left: auto; margin-right: auto; }
 .cta-final .hero-actions { justify-content: center; }
 
-/* ---------- FAQ ---------- */
-.faq-list { margin-top: 36px; }
-.faq-item {
-  border-top: 1px solid var(--border);
-}
-.faq-item:last-child { border-bottom: 1px solid var(--border); }
-.faq-q {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  font-family: var(--font-display);
-  font-size: clamp(16px, 2.2vw, 18px);
-  font-weight: 700;
-  color: var(--text);
-  cursor: pointer;
-  padding: 20px 0;
-  list-style: none;
-  user-select: none;
-  -webkit-tap-highlight-color: transparent;
-}
-.faq-q::-webkit-details-marker { display: none; }
-.faq-q::after {
-  content: '+';
-  font-family: var(--font-mono);
-  font-size: 24px;
-  color: var(--accent);
-  flex-shrink: 0;
-  line-height: 1;
-  transition: transform .15s ease;
-}
-.faq-item[open] > .faq-q::after { transform: rotate(45deg); }
-.faq-a { padding: 0 0 24px; }
-.faq-a p { color: var(--muted); margin: 0; font-size: 15px; line-height: 1.7; }
-.faq-a strong { color: var(--text); }
+/* (FAQ section removed.) */
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--border); background: var(--bg); padding: 48px 0 28px; }
