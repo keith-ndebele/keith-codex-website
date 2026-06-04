@@ -12,3 +12,6 @@ desktop.ini
 # Logs / misc
 *.log
 .cache/
+
+# Wrangler / Cloudflare cache
+.wrangler/
