@@ -1,0 +1,14 @@
+{
+  "name": "keith-codex-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marketing site for Keith Codex - web design, development & automation (Johannesburg).",
+  "type": "module",
+  "scripts": {
+    "build:assets": "node scripts/optimize-assets.mjs",
+    "deploy": "wrangler pages deploy public --project-name=keith-codex --branch=main"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}

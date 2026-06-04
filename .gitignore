@@ -13,5 +13,8 @@ desktop.ini
 *.log
 .cache/
 
+# Node (asset build tooling only - site itself has no build step)
+node_modules/
+
 # Wrangler / Cloudflare cache
 .wrangler/
