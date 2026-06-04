@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keith Codex — Logo Preview</title>
+<style>
+  body{margin:0;font-family:'Segoe UI',Arial,sans-serif}
+  section{padding:56px 40px;text-align:center}
+  .dark{background:#0E0E10;color:#fff}
+  .light{background:#F5F5F5;color:#0E0E10}
+  h2{font-weight:400;letter-spacing:2px;font-size:13px;text-transform:uppercase;opacity:.55;margin:0 0 28px}
+  .row{display:flex;gap:56px;align-items:center;justify-content:center;flex-wrap:wrap}
+  .swatch{display:flex;flex-direction:column;align-items:center;gap:12px}
+  .label{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.45}
+  .wordmark{font-size:30px;letter-spacing:3px}
+</style>
+</head>
+<body>
+  <section class="dark">
+    <h2>On dark — primary</h2>
+    <div class="row" style="margin-bottom:40px">
+      <div class="swatch"><span class="label">Full lockup</span><img src="assets/logo-full.svg" width="360" alt=""></div>
+    </div>
+    <div class="row">
+      <div class="swatch"><span class="label">Mark</span><img src="assets/logo-mark.svg" width="130" alt=""></div>
+      <div class="swatch"><span class="label">Favicon 40px</span><img src="assets/logo-mark.svg" width="40" alt=""></div>
+      <div class="swatch"><span class="label">Favicon 24px</span><img src="assets/logo-mark.svg" width="24" alt=""></div>
+    </div>
+  </section>
+  <section class="light">
+    <h2>On light — ink version</h2>
+    <div class="row">
+      <div style="display:flex;align-items:center;gap:20px">
+        <svg width="78" viewBox="0 0 120 80" fill="none">
+          <g stroke="#0E0E10" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="42,14 16,40 42,66"/><line x1="52" y1="70" x2="68" y2="10"/><polyline points="78,14 104,40 78,66"/>
+          </g>
+        </svg>
+        <span class="wordmark"><span style="font-weight:400">KEITH</span> <span style="font-weight:800">CODEX</span></span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keith Codex — Web Design, Development & Automation | Johannesburg</title>
+  <meta name="description" content="Keith Codex builds fast, modern websites and smart automations for small South African businesses. Websites, email & social automation, and chatbots — based in Johannesburg." />
+  <meta name="author" content="Keith Codex" />
+  <meta name="geo.region" content="ZA-GP" />
+  <meta name="geo.placename" content="Johannesburg" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://keithcodex.co.za" />
+
+  <!-- Favicon + app icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+  <!-- TODO: Create a 180×180px PNG version of your logo and save as assets/apple-touch-icon.png -->
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0A0A0B" />
+
+  <!-- Open Graph (controls how links look when shared on WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="Keith Codex" />
+  <meta property="og:url"         content="https://keithcodex.co.za" />
+  <meta property="og:title"       content="Keith Codex — Web Design, Development & Automation" />
+  <meta property="og:description" content="Fast, modern websites and automations for South African small businesses." />
+  <!-- TODO: Create a 1200×630px branded image (logo + tagline on dark bg) and save as assets/og-image.jpg -->
+  <meta property="og:image"       content="https://keithcodex.co.za/assets/og-image.jpg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale"      content="en_ZA" />
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Keith Codex — Web Design & Automation | Johannesburg" />
+  <meta name="twitter:description" content="Fast, modern websites and automations for South African small businesses." />
+  <meta name="twitter:image"       content="https://keithcodex.co.za/assets/og-image.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Local Business structured data (helps Google show you in local search) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Keith Codex",
+    "description": "Web design, development and automation for South African small businesses.",
+    "url": "https://keithcodex.co.za",
+    "telephone": "+27713715689",
+    "email": "Keithcodex@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Johannesburg",
+      "addressRegion": "Gauteng",
+      "addressCountry": "ZA"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "South Africa"
+    },
+    "priceRange": "R1950–R6500+",
+    "currenciesAccepted": "ZAR",
+    "paymentAccepted": "EFT",
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "sameAs": [
+      "https://wa.me/27713715689"
+    ]
+  }
+  </script>
+
+  <!-- TODO: Add Google Analytics tag here once you have a GA4 property set up -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+</head>
+<body>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand" aria-label="Keith Codex home">
+        <img src="assets/logo-mark.svg" alt="" width="34" height="23" />
+        <span class="brand-name"><span>KEITH</span> <strong>CODEX</strong></span>
+      </a>
+      <nav class="nav-links" id="primary-nav" aria-label="Primary">
+        <a href="#pricing">Pricing</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#faq">FAQ</a>
+        <a href="#start">Contact</a>
+      </nav>
+      <a href="#start" class="btn btn-accent btn-sm header-cta">Start a project</a>
+      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Web Design · Development · Automation — Johannesburg, SA</p>
+        <h1>Websites that win<br>you customers.</h1>
+        <p class="lede">
+          Fast, modern websites for South African small businesses — plus the email,
+          social, and chatbot automations that save you hours every week.
+        </p>
+        <div class="hero-actions">
+          <a href="#start" class="btn btn-accent">Start a project</a>
+          <a href="https://wa.me/27713715689" class="btn btn-ghost" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+        <p class="hero-note"><span class="mono">recent work —</span> CleanWave Kicks · Trashy Steez · ACID DRIP</p>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section id="pricing" class="section section-alt">
+      <div class="wrap">
+        <p class="section-tag mono">001 — Pricing</p>
+        <h2 class="section-title">Simple, upfront pricing</h2>
+        <p class="section-sub">Per project, in rands. 50% deposit to start, balance before launch.</p>
+
+        <div class="grid grid-3 pricing">
+          <article class="card price-card">
+            <h3>Starter</h3>
+            <p class="price"><span class="mono">R</span>1,950</p>
+            <p class="price-for">Startups &amp; simple services</p>
+            <ul class="ticks">
+              <li>1-page site (up to 5 sections)</li>
+              <li>Mobile &amp; tablet friendly</li>
+              <li>WhatsApp button + contact form</li>
+              <li>Free .co.za domain (year 1)</li>
+              <li>3 months free hosting</li>
+              <li>3-day turnaround</li>
+            </ul>
+            <a href="#start" class="btn btn-ghost btn-block">Choose Starter</a>
+          </article>
+
+          <article class="card price-card featured">
+            <span class="badge mono">Most popular</span>
+            <h3>Business</h3>
+            <p class="price"><span class="mono">R</span>3,500</p>
+            <p class="price-for">Growing service businesses</p>
+            <ul class="ticks">
+              <li>Everything in Starter, plus:</li>
+              <li>Up to 5 pages</li>
+              <li>Google Reviews + Maps</li>
+              <li>Blog functionality</li>
+              <li>Basic on-page SEO</li>
+              <li>7-day turnaround</li>
+            </ul>
+            <a href="#start" class="btn btn-accent btn-block">Choose Business</a>
+          </article>
+
+          <article class="card price-card">
+            <h3>Pro / Custom</h3>
+            <p class="price">from <span class="mono">R</span>6,500</p>
+            <p class="price-for">Bookings, dashboards &amp; automation</p>
+            <ul class="ticks">
+              <li>Everything in Business, plus:</li>
+              <li>Bookings / orders + database</li>
+              <li>Automated emails</li>
+              <li>Live calculators &amp; dashboards</li>
+              <li>Email, social &amp; chatbot automation</li>
+              <li>Quoted per project</li>
+            </ul>
+            <a href="#start" class="btn btn-ghost btn-block">Get a quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Start a project (form) ===== -->
+    <section id="start" class="section">
+      <div class="wrap start-inner">
+        <p class="section-tag mono">002 — Start a project</p>
+        <h2 class="section-title">Tell me what you need</h2>
+        <p class="section-sub">Takes about a minute — mostly tick boxes. I'll reply with a quote.</p>
+
+        <div class="form-embed">
+          <!-- PASTE YOUR GOOGLE FORM EMBED CODE HERE -->
+          <!-- In Google Forms: Send → < > → copy the <iframe>, then replace this whole placeholder div. -->
+          <div class="form-placeholder">
+            <p class="mono">[ project brief form ]</p>
+            <p>Your Google Form will be embedded here. Until then, reach out directly:</p>
+          </div>
+        </div>
+
+        <div class="start-fallback">
+          <a href="https://wa.me/27713715689" class="btn btn-accent" target="_blank" rel="noopener">WhatsApp 071 371 5689</a>
+          <!-- TODO: Update email to keith@keithcodex.co.za once the domain is live -->
+          <a href="mailto:Keithcodex@gmail.com" class="btn btn-ghost">Keithcodex@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <p class="section-tag mono">003 — Services</p>
+        <h2 class="section-title">What I do</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <span class="card-num mono">/01</span>
+            <h3>Websites</h3>
+            <p>Fast, mobile-first websites that load instantly and look the part — from a sharp one-pager to a full multi-page business site.</p>
+          </article>
+          <article class="card">
+            <span class="card-num mono">/02</span>
+            <h3>Automation</h3>
+            <p>Put the busywork on autopilot — email follow-ups, social media scheduling, lead routing, and behind-the-scenes business workflows.</p>
+          </article>
+          <article class="card">
+            <span class="card-num mono">/03</span>
+            <h3>Chatbots</h3>
+            <p>Friendly chatbots that answer FAQs, capture leads, and book clients 24/7 — even while you sleep.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Work (image band) ===== -->
+    <section id="work" class="section band band-workspace">
+      <div class="wrap">
+        <p class="section-tag mono">004 — Selected work</p>
+        <h2 class="section-title">Recent builds</h2>
+        <div class="grid grid-2">
+          <article class="card work-card">
+            <div class="work-tags mono">Next.js · Supabase · Bookings</div>
+            <h3>CleanWave Kicks</h3>
+            <p>A sneaker-cleaning business needed online bookings. I built a site with a live price calculator, a database that logs every booking, and automated WhatsApp + email confirmations.</p>
+            <a href="https://cleanwavekicks.vercel.app" class="link-arrow" target="_blank" rel="noopener">View site →</a>
+          </article>
+          <article class="card work-card">
+            <div class="work-tags mono">Static · Lead capture · Supabase</div>
+            <h3>Trashy Steez</h3>
+            <p>A print &amp; merch brand needed a fast site that captures leads. I built a static site with a quote form that logs every lead to a database and opens WhatsApp instantly.</p>
+            <span class="link-arrow muted">Case study coming soon</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About (image band) ===== -->
+    <section id="about" class="section band band-code">
+      <div class="wrap about-inner">
+        <p class="section-tag mono">005 — About</p>
+        <h2 class="section-title">Hi, I'm Keith.</h2>
+        <!-- TODO: Add a professional photo of yourself to the about section — it builds trust significantly -->
+        <p class="about-copy">
+          I'm a web developer based in Johannesburg. I build websites and automations for
+          small businesses — and I keep it simple, fast, and honest. No agency mark-up, no
+          jargon: just clean work that makes your business look professional and run smoother.
+        </p>
+        <p class="about-copy">
+          Whether you need a one-page site by the weekend or a full booking system with
+          automated follow-ups, I'll build the right-sized thing for your budget.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <!--
+      TODO BEFORE GOING LIVE:
+      Replace the placeholder quotes below with real ones from your clients.
+      Two sentences is enough — ask CleanWave Kicks and Trashy Steez over WhatsApp.
+      Something like: "What would you say about working with Keith Codex in 1-2 sentences?"
+    -->
+    <section id="testimonials" class="section section-alt">
+      <div class="wrap">
+        <p class="section-tag mono">006 — Testimonials</p>
+        <h2 class="section-title">What clients say</h2>
+        <div class="grid grid-3 testimonial-grid">
+
+          <article class="card testimonial-card">
+            <p class="testimonial-quote">Keith built our booking system exactly how we described — clients were booking online the same day it went live. Exactly what we needed.</p>
+            <div class="testimonial-author">
+              <strong>CleanWave Kicks</strong>
+              <span class="mono">Sneaker cleaning · Johannesburg</span>
+            </div>
+          </article>
+
+          <article class="card testimonial-card">
+            <p class="testimonial-quote">Site was live in 3 days and leads started coming through the same week. The whole process was smooth and there were no surprises.</p>
+            <div class="testimonial-author">
+              <strong>Trashy Steez</strong>
+              <span class="mono">Print &amp; merch · SA</span>
+            </div>
+          </article>
+
+          <article class="card testimonial-card">
+            <!-- TODO: Replace with a third real testimonial (ACID DRIP or another client) -->
+            <p class="testimonial-quote">Clean, fast, professional. Keith kept us in the loop the whole time and delivered on every commitment.</p>
+            <div class="testimonial-author">
+              <strong>ACID DRIP</strong>
+              <span class="mono">Streetwear · SA</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section section-alt">
+      <div class="wrap">
+        <p class="section-tag mono">007 — FAQ</p>
+        <h2 class="section-title">Common questions</h2>
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary class="faq-q">How long does a website take?</summary>
+            <div class="faq-a">
+              <p>The <strong>Starter package ships in 3 business days</strong>, Business in 7. Custom/Pro projects are scoped individually but you always get a firm deadline upfront. Turnaround depends on how quickly you get me your content — I'll send a simple checklist so nothing stalls.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">What do I need to provide?</summary>
+            <div class="faq-a">
+              <p>Your services, pricing, contact details — that's it for most sites. A logo if you have one, and photos if you want them. No logo or photos? I'll use clean typography and stock images to get you live, and you can swap in your own assets later.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">Do I own the website once it's built?</summary>
+            <div class="faq-a">
+              <p><strong>Yes — 100%.</strong> Once the final payment clears, the code, domain, and hosting account are yours. No lock-in, no ongoing retainer unless you want one.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">Can I update the site myself later?</summary>
+            <div class="faq-a">
+              <p>Yes if you want to — I'll hand over the files and a short walkthrough. Prefer not to touch it? I offer a monthly maintenance add-on where I handle updates, backups, and small tweaks for a flat rate.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">Do you work with businesses outside Johannesburg?</summary>
+            <div class="faq-a">
+              <p>Absolutely. Everything is done remotely via WhatsApp and email, so it works for anyone in South Africa (and beyond). Most check-ins are async, so there's no need to schedule calls unless you prefer it.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-q">How does payment work?</summary>
+            <div class="faq-a">
+              <p><strong>50% deposit</strong> before I start, the <strong>remaining 50%</strong> before the site goes live. Payment via EFT. No surprises, no hidden fees.</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#home" class="brand" aria-label="Keith Codex home">
+        <img src="assets/logo-mark.svg" alt="" width="30" height="20" />
+        <span class="brand-name"><span>KEITH</span> <strong>CODEX</strong></span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#pricing">Pricing</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#faq">FAQ</a>
+        <a href="#start">Start a project</a>
+      </nav>
+      <div class="footer-contact mono">
+        <a href="https://wa.me/27713715689" target="_blank" rel="noopener">WhatsApp 071 371 5689</a>
+        <!-- TODO: Update to keith@keithcodex.co.za once domain is live -->
+        <a href="mailto:Keithcodex@gmail.com">Keithcodex@gmail.com</a>
+      </div>
+    </div>
+    <div class="wrap footer-base mono">© 2026 Keith Codex · Web design, development &amp; automation · Johannesburg, SA</div>
+  </footer>
+
+  <!-- Mobile navigation toggle -->
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const siteHeader = document.querySelector('.site-header');
+    const primaryNav = document.getElementById('primary-nav');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = siteHeader.classList.toggle('nav-open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+      navToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    });
+
+    // Close nav when any nav link is tapped
+    primaryNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        siteHeader.classList.remove('nav-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Open navigation menu');
+      });
+    });
+  </script>
+
+</body>
+</html>
