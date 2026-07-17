@@ -488,6 +488,19 @@ main:focus { outline: none; }
   text-transform: uppercase; color: var(--ink-muted); margin-bottom: var(--space-4);
   display: flex; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap;
 }
+/* Mounted photo plates, like prints tipped into a book */
+.plate-fig { margin: 0 0 var(--space-6); }
+.plate-fig picture, .plate-fig img { display: block; width: 100%; height: auto; }
+.plate-fig picture {
+  background: var(--color-bg);
+  padding: 6px;
+  box-shadow: var(--shadow-md);
+}
+.plate-fig figcaption {
+  margin-top: var(--space-2);
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ink-muted);
+}
 .work-tags { color: var(--ink-accent); }
 .plate h3 { font-size: 28px; margin-bottom: var(--space-3); }
 .plate p { color: var(--ink-muted); max-width: 56ch; }
