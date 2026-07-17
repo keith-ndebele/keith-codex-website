@@ -14,9 +14,9 @@
   <link rel="canonical" href="https://keithcodex.co.za" />
 
   <!-- Favicon + app icons -->
-  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="theme-color" content="#F4EEE2" />
 
   <!-- Open Graph (controls how links look when shared on WhatsApp, Facebook, LinkedIn) -->
   <meta property="og:type"        content="website" />
@@ -35,14 +35,13 @@
   <meta name="twitter:description" content="Fast, modern websites and automation for Johannesburg small businesses." />
   <meta name="twitter:image"       content="https://keithcodex.co.za/assets/og-image.jpg" />
 
-  <!-- Google Fonts -->
+  <!-- Fonts: Fraunces (display serif) + Archivo (body) + IBM Plex Mono (marginalia) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-  <!-- Preload hero background (LCP) -->
-  <link rel="preload" as="image" href="assets/bg-hero.webp" imagesrcset="assets/bg-hero-mobile.webp 900w, assets/bg-hero.webp 1920w" imagesizes="100vw" type="image/webp" />
   <link rel="stylesheet" href="css/styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
 
   <!-- Local Business structured data (helps Google show you in local search) -->
   <script type="application/ld+json">
@@ -97,11 +96,17 @@
 
   <a href="#main" class="skip-link">Skip to main content</a>
 
-  <!-- ===== Header / Nav ===== -->
+  <!-- ===== Masthead ===== -->
   <header class="site-header">
     <div class="wrap header-inner">
       <a href="#home" class="brand" aria-label="Keith Codex home">
-        <img src="assets/logo-mark.svg" alt="" width="34" height="23" />
+        <svg viewBox="0 0 120 80" width="30" height="20" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="42,14 16,40 42,66"/>
+            <line x1="52" y1="70" x2="68" y2="10"/>
+            <polyline points="78,14 104,40 78,66"/>
+          </g>
+        </svg>
         <span class="brand-name"><span>KEITH</span> <strong>CODEX</strong></span>
       </a>
       <nav class="nav-links" id="primary-nav" aria-label="Primary">
@@ -116,39 +121,60 @@
         <span class="hamburger-bar"></span>
         <span class="hamburger-bar"></span>
       </button>
+      <div class="progress-rule" aria-hidden="true"><span id="progress"></span></div>
     </div>
   </header>
+
+  <!-- ===== Index rail (signature element, desktop) ===== -->
+  <nav class="index-rail" aria-label="Contents">
+    <p class="rail-head">Contents</p>
+    <ol>
+      <li data-target="pricing"><a href="#pricing"><span class="rail-num">001</span> Pricing</a></li>
+      <li data-target="start"><a href="#start"><span class="rail-num">002</span> Start</a></li>
+      <li data-target="services"><a href="#services"><span class="rail-num">003</span> Services</a></li>
+      <li data-target="work"><a href="#work"><span class="rail-num">004</span> Work</a></li>
+      <li data-target="about"><a href="#about"><span class="rail-num">005</span> About</a></li>
+    </ol>
+  </nav>
 
   <main id="main">
 
     <!-- ===== Hero ===== -->
     <section id="home" class="hero">
-      <div class="wrap hero-inner">
-        <p class="eyebrow">Web Design &amp; Automation · Johannesburg</p>
-        <h1>Websites that win<br>you customers.</h1>
-        <p class="lede">
+      <div class="wrap">
+        <div class="doc-meta rise">
+          <span>Field manual <span class="accent">·</span> KC/2026</span>
+          <span>Johannesburg, ZA</span>
+        </div>
+        <p class="eyebrow rise">Web Design &amp; Automation · Johannesburg</p>
+        <h1 class="rise">Websites that <em>win</em> you customers.</h1>
+        <p class="lede rise">
           Fast, modern websites for Johannesburg small businesses, plus the email,
           social, and chatbot automation that saves you hours every week.
         </p>
-        <div class="hero-actions">
+        <div class="hero-actions rise">
           <a href="#start" class="btn btn-accent">Start a project</a>
-          <a href="https://wa.me/27713715689?text=Hi%20Keith%2C%20I%27d%20like%20a%20website%20quote" class="btn btn-ghost" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a href="https://wa.me/27713715689?text=Hi%20Keith%2C%20I%27d%20like%20a%20website%20quote" class="btn" target="_blank" rel="noopener">Chat on WhatsApp</a>
         </div>
-        <p class="hero-note"><span class="mono">recent work:</span> CleanWave Kicks · Trashy Steez · ACID DRIP</p>
+        <p class="hero-note rise"><span class="accent">recent work:</span> CleanWave Kicks · Trashy Steez · ACID DRIP</p>
       </div>
     </section>
 
-    <!-- ===== Pricing ===== -->
-    <section id="pricing" class="section section-alt">
+    <!-- ===== 001 · Pricing ===== -->
+    <section id="pricing" class="section">
       <div class="wrap">
-        <p class="section-tag mono">001 · Pricing</p>
-        <h2 class="section-title">Simple, upfront pricing</h2>
-        <p class="section-sub">Per project, in rands. 50% deposit to start, balance before launch.</p>
+        <div class="doc-rule">
+          <p class="section-tag">001 · Pricing</p>
+          <p class="doc-ref">Ref KC-01 · Rates in ZAR</p>
+        </div>
+        <h2 class="section-title reveal">Simple, upfront pricing</h2>
+        <p class="section-sub reveal">Per project, in rands. 50% deposit to start, balance before launch.</p>
 
-        <div class="grid grid-3 pricing">
-          <article class="card price-card">
+        <div class="sheet reveal">
+          <article class="spec">
+            <p class="spec-head"><span>Spec / 01</span><span>3-day build</span></p>
             <h3>Starter</h3>
-            <p class="price"><span class="mono">R</span>1,950</p>
+            <p class="price"><span class="cur">R</span>1,950</p>
             <p class="price-for">Startups &amp; simple services</p>
             <ul class="ticks">
               <li>1-page site (up to 5 sections)</li>
@@ -158,13 +184,14 @@
               <li>You own the code &amp; site</li>
               <li>3-day turnaround</li>
             </ul>
-            <a href="#start" class="btn btn-ghost btn-block">Choose Starter</a>
+            <a href="#start" class="btn btn-block">Choose Starter</a>
           </article>
 
-          <article class="card price-card featured">
-            <span class="badge mono">Most popular</span>
+          <article class="spec featured">
+            <span class="stamp">Most popular</span>
+            <p class="spec-head"><span>Spec / 02</span><span>7-day build</span></p>
             <h3>Business</h3>
-            <p class="price"><span class="mono">R</span>3,500</p>
+            <p class="price"><span class="cur">R</span>3,500</p>
             <p class="price-for">Growing service businesses</p>
             <ul class="ticks">
               <li>Everything in Starter, plus:</li>
@@ -177,9 +204,10 @@
             <a href="#start" class="btn btn-accent btn-block">Choose Business</a>
           </article>
 
-          <article class="card price-card">
+          <article class="spec">
+            <p class="spec-head"><span>Spec / 03</span><span>Quoted</span></p>
             <h3>Pro / Custom</h3>
-            <p class="price">from <span class="mono">R</span>6,500</p>
+            <p class="price"><span class="from">from </span><span class="cur">R</span>6,500</p>
             <p class="price-for">Bookings, dashboards &amp; automation</p>
             <ul class="ticks">
               <li>Everything in Business, plus:</li>
@@ -189,45 +217,51 @@
               <li>Email, social &amp; chatbot automation</li>
               <li>Quoted per project</li>
             </ul>
-            <a href="#start" class="btn btn-ghost btn-block">Get a quote</a>
+            <a href="#start" class="btn btn-block">Get a quote</a>
           </article>
         </div>
-        <p class="pricing-note mono">Need ongoing support? Maintenance plans from <strong>R250/mo</strong> for updates, hosting &amp; peace of mind. <a href="#start">Ask about a retainer →</a></p>
+        <p class="pricing-note reveal">Need ongoing support? Maintenance plans from <strong>R250/mo</strong> for updates, hosting &amp; peace of mind. <a href="#start">Ask about a retainer →</a></p>
       </div>
     </section>
 
-    <!-- ===== Start a project ===== -->
+    <!-- ===== 002 · Start a project ===== -->
     <section id="start" class="section">
       <div class="wrap start-inner">
-        <p class="section-tag mono">002 · Start a project</p>
-        <h2 class="section-title">Tell me about your project</h2>
-        <p class="section-sub">The fastest way to start: send a quick WhatsApp with what you need and I'll reply with a quote, usually the same day. Prefer email? That works too.</p>
+        <div class="doc-rule">
+          <p class="section-tag">002 · Start a project</p>
+          <p class="doc-ref">Same-day quotes</p>
+        </div>
+        <h2 class="section-title reveal">Tell me about your project</h2>
+        <p class="section-sub reveal">The fastest way to start: send a quick WhatsApp with what you need and I'll reply with a quote, usually the same day. Prefer email? That works too.</p>
 
-        <div class="start-fallback">
+        <div class="start-fallback reveal">
           <a href="https://wa.me/27713715689?text=Hi%20Keith%2C%20I%27d%20like%20a%20website%20quote" class="btn btn-accent" target="_blank" rel="noopener">WhatsApp 071 371 5689</a>
-          <a href="mailto:keithcodex@gmail.com" class="btn btn-ghost">keithcodex@gmail.com</a>
+          <a href="mailto:keithcodex@gmail.com" class="btn">keithcodex@gmail.com</a>
         </div>
       </div>
     </section>
 
-    <!-- ===== Services ===== -->
+    <!-- ===== 003 · Services ===== -->
     <section id="services" class="section">
       <div class="wrap">
-        <p class="section-tag mono">003 · Services</p>
-        <h2 class="section-title">Web design &amp; automation services</h2>
-        <div class="grid grid-3">
-          <article class="card">
-            <span class="card-num mono">/01</span>
+        <div class="doc-rule">
+          <p class="section-tag">003 · Services</p>
+          <p class="doc-ref">Ref KC-03</p>
+        </div>
+        <h2 class="section-title reveal">Web design &amp; automation services</h2>
+        <div class="ledger reveal">
+          <article class="ledger-row">
+            <span class="ledger-num">/01</span>
             <h3>Web design</h3>
             <p>Fast, mobile-first websites that load instantly and look the part, from a sharp one-pager to a full multi-page business site.</p>
           </article>
-          <article class="card">
-            <span class="card-num mono">/02</span>
+          <article class="ledger-row">
+            <span class="ledger-num">/02</span>
             <h3>Automation</h3>
             <p>Put the busywork on autopilot: email follow-ups, social media scheduling, lead routing, and behind-the-scenes business workflows.</p>
           </article>
-          <article class="card">
-            <span class="card-num mono">/03</span>
+          <article class="ledger-row">
+            <span class="ledger-num">/03</span>
             <h3>Chatbots</h3>
             <p>Friendly chatbots that answer FAQs, capture leads, and book clients 24/7, even while you sleep.</p>
           </article>
@@ -235,20 +269,23 @@
       </div>
     </section>
 
-    <!-- ===== Work (image band) ===== -->
-    <section id="work" class="section band band-workspace">
+    <!-- ===== 004 · Work (ink plates) ===== -->
+    <section id="work" class="section band-ink">
       <div class="wrap">
-        <p class="section-tag mono">004 · Selected work</p>
-        <h2 class="section-title">Recent builds</h2>
-        <div class="grid grid-2">
-          <article class="card work-card">
-            <div class="work-tags mono">Next.js · Supabase · Bookings</div>
+        <div class="doc-rule">
+          <p class="section-tag">004 · Selected work</p>
+          <p class="doc-ref">The plates</p>
+        </div>
+        <h2 class="section-title reveal">Recent builds</h2>
+        <div class="plates reveal">
+          <article class="plate">
+            <p class="plate-head"><span>Plate / 01</span><span class="work-tags">Next.js · Supabase · Bookings</span></p>
             <h3>CleanWave Kicks</h3>
             <p>A sneaker-cleaning business needed online bookings. I built a site with a live price calculator, a database that logs every booking, and automated WhatsApp + email confirmations.</p>
             <a href="https://cleanwavekicks.co.za" class="link-arrow" target="_blank" rel="noopener">View site →</a>
           </article>
-          <article class="card work-card">
-            <div class="work-tags mono">Static · Lead capture · Supabase</div>
+          <article class="plate">
+            <p class="plate-head"><span>Plate / 02</span><span class="work-tags">Static · Lead capture · Supabase</span></p>
             <h3>Trashy Steez</h3>
             <p>A print &amp; merch brand needed a fast site that captures leads. I built a static site with a quote form that logs every lead to a database and opens WhatsApp instantly.</p>
           </article>
@@ -256,43 +293,53 @@
       </div>
     </section>
 
-    <!-- ===== About (image band) ===== -->
-    <section id="about" class="section band band-code">
+    <!-- ===== 005 · About ===== -->
+    <section id="about" class="section">
       <div class="wrap about-inner">
-        <p class="section-tag mono">005 · About</p>
-        <h2 class="section-title">Hi, I'm Keith.</h2>
-        <p class="about-copy">
+        <div class="doc-rule">
+          <p class="section-tag">005 · About</p>
+          <p class="doc-ref">The author</p>
+        </div>
+        <h2 class="section-title reveal">Hi, I'm Keith.</h2>
+        <p class="about-copy dropcap reveal">
           I'm a web developer based in Johannesburg. I build websites and automation for
           small businesses, and I keep it simple, fast, and honest. No agency mark-up, no
           jargon: just clean work that makes your business look professional and run smoother.
         </p>
-        <p class="about-copy">
+        <p class="about-copy muted reveal">
           Whether you need a one-page site by the weekend or a full booking system with
           automated follow-ups, I'll build the right-sized thing for your budget, and help
           your Johannesburg business get found on Google.
         </p>
+        <span class="seal reveal">Keith Codex · Johannesburg · Est. 2026</span>
       </div>
     </section>
 
     <!-- ===== Closing CTA ===== -->
     <section class="section cta-final">
       <div class="wrap">
-        <h2 class="section-title">Ready to get your business online?</h2>
-        <p class="section-sub">Tell me what you need on WhatsApp and I'll send a quote the same day. No pressure, no jargon.</p>
-        <div class="hero-actions">
+        <h2 class="section-title reveal">Ready to get your business online?</h2>
+        <p class="section-sub reveal">Tell me what you need on WhatsApp and I'll send a quote the same day. No pressure, no jargon.</p>
+        <div class="hero-actions reveal">
           <a href="https://wa.me/27713715689?text=Hi%20Keith%2C%20I%27d%20like%20a%20website%20quote" class="btn btn-accent" target="_blank" rel="noopener">Chat on WhatsApp</a>
-          <a href="mailto:keithcodex@gmail.com" class="btn btn-ghost">Email me</a>
+          <a href="mailto:keithcodex@gmail.com" class="btn">Email me</a>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ===== Footer ===== -->
+  <!-- ===== Footer: colophon ===== -->
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a href="#home" class="brand" aria-label="Keith Codex home">
-        <img src="assets/logo-mark.svg" alt="" width="30" height="20" />
+        <svg viewBox="0 0 120 80" width="26" height="17" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="42,14 16,40 42,66"/>
+            <line x1="52" y1="70" x2="68" y2="10"/>
+            <polyline points="78,14 104,40 78,66"/>
+          </g>
+        </svg>
         <span class="brand-name"><span>KEITH</span> <strong>CODEX</strong></span>
       </a>
       <nav class="footer-links" aria-label="Footer">
@@ -307,11 +354,11 @@
         <a href="mailto:keithcodex@gmail.com">keithcodex@gmail.com</a>
       </address>
     </div>
-    <div class="wrap footer-base mono">© <span id="yr">2026</span> Keith Codex · Web design, development &amp; automation · Johannesburg, SA</div>
+    <div class="wrap footer-base mono">© <span id="yr">2026</span> Keith Codex · Web design, development &amp; automation · Johannesburg, SA · Set in Fraunces &amp; Archivo, built by hand.</div>
   </footer>
 
-  <!-- Mobile navigation toggle -->
   <script>
+    // Mobile navigation toggle
     const navToggle = document.querySelector('.nav-toggle');
     const siteHeader = document.querySelector('.site-header');
     const primaryNav = document.getElementById('primary-nav');
@@ -322,7 +369,6 @@
       navToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
     });
 
-    // Close nav when any nav link is tapped
     primaryNav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         siteHeader.classList.remove('nav-open');
@@ -333,6 +379,56 @@
 
     // Auto-update the copyright year
     document.getElementById('yr').textContent = new Date().getFullYear();
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Scroll reveals + drawing rules (transform/opacity only)
+    const revealables = document.querySelectorAll('.reveal, .doc-rule');
+    if (reducedMotion || !('IntersectionObserver' in window)) {
+      revealables.forEach(el => el.classList.add('is-inview'));
+    } else {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-inview');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+      revealables.forEach(el => io.observe(el));
+    }
+
+    // Index rail: mark the section currently in view
+    const railItems = document.querySelectorAll('.index-rail li');
+    if ('IntersectionObserver' in window && railItems.length) {
+      const sectionIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            railItems.forEach(li => li.classList.toggle('is-active', li.dataset.target === entry.target.id));
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      railItems.forEach(li => {
+        const section = document.getElementById(li.dataset.target);
+        if (section) sectionIO.observe(section);
+      });
+    }
+
+    // Mobile reading-progress rule (rAF-throttled, transform only)
+    const progress = document.getElementById('progress');
+    if (progress && !reducedMotion) {
+      let ticking = false;
+      const update = () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        progress.style.transform = 'scaleX(' + (max > 0 ? doc.scrollTop / max : 0) + ')';
+        ticking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      update();
+    }
   </script>
 
 </body>
