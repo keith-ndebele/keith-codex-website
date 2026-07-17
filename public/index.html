@@ -41,7 +41,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Preload hero background (LCP) -->
-  <link rel="preload" as="image" href="assets/bg-trust.jpg" />
+  <link rel="preload" as="image" href="assets/bg-hero.webp" imagesrcset="assets/bg-hero-mobile.webp 900w, assets/bg-hero.webp 1920w" imagesizes="100vw" type="image/webp" />
   <link rel="stylesheet" href="css/styles.css" />
 
   <!-- Local Business structured data (helps Google show you in local search) -->
@@ -95,6 +95,8 @@
 </head>
 <body>
 
+  <a href="#main" class="skip-link">Skip to main content</a>
+
   <!-- ===== Header / Nav ===== -->
   <header class="site-header">
     <div class="wrap header-inner">
@@ -117,7 +119,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
     <!-- ===== Hero ===== -->
     <section id="home" class="hero">
@@ -190,6 +192,7 @@
             <a href="#start" class="btn btn-ghost btn-block">Get a quote</a>
           </article>
         </div>
+        <p class="pricing-note mono">Need ongoing support? Maintenance plans from <strong>R250/mo</strong> for updates, hosting &amp; peace of mind. <a href="#start">Ask about a retainer →</a></p>
       </div>
     </section>
 
@@ -297,13 +300,14 @@
         <a href="#services">Services</a>
         <a href="#work">Work</a>
         <a href="#start">Start a project</a>
+        <a href="/privacy.html">Privacy Policy</a>
       </nav>
-      <div class="footer-contact mono">
+      <address class="footer-contact mono">
         <a href="https://wa.me/27713715689" target="_blank" rel="noopener">WhatsApp 071 371 5689</a>
         <a href="mailto:keithcodex@gmail.com">keithcodex@gmail.com</a>
-      </div>
+      </address>
     </div>
-    <div class="wrap footer-base mono">© 2026 Keith Codex · Web design, development &amp; automation · Johannesburg, SA</div>
+    <div class="wrap footer-base mono">© <span id="yr">2026</span> Keith Codex · Web design, development &amp; automation · Johannesburg, SA</div>
   </footer>
 
   <!-- Mobile navigation toggle -->
@@ -326,6 +330,9 @@
         navToggle.setAttribute('aria-label', 'Open navigation menu');
       });
     });
+
+    // Auto-update the copyright year
+    document.getElementById('yr').textContent = new Date().getFullYear();
   </script>
 
 </body>

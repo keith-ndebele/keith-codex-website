@@ -18,7 +18,7 @@ const ASSETS = join(__dirname, '..', 'public', 'assets');
 
 // Brand tokens (mirror css/styles.css)
 const BG = '#0A0A0B';
-const ACCENT = '#F26B1D';
+const ACCENT = '#F43F5E';
 const WHITE = '#FFFFFF';
 const TEXT = '#ECECEE';
 const MUTED = '#A6A6AE';
