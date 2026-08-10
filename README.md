@@ -2,8 +2,8 @@
 
 Marketing site for **Keith Codex** - web design, development & automation for South African small businesses, based in Johannesburg.
 
-- Live (temporary): https://keith-codex.pages.dev
-- Production domain (pending): https://keithcodex.co.za
+- **Live:** https://keithcodex.co.za
+- Cloudflare Pages preview: https://keith-codex.pages.dev
 
 ## Stack
 
